@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>You have been summoned</title>
+<meta name="description" content="A small New Year matter that needs your attention.">
+<meta name="theme-color" content="#0a1c35">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M10 6h12l3 16H7z' fill='%23ffab2e'/><path d='M12 22h8l1 4H11z' fill='%23c8321f'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Mukta:wght@500;700&family=Rozha+One&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.172.0/build/three.module.min.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.172.0/examples/jsm/"
+} }
+</script>
+</head>
+<body data-stage="intro">
+<div class="music-source" aria-hidden="true"><div id="player"></div></div>
+<canvas id="scene" aria-hidden="true"></canvas>
+
+<button class="music" id="music" type="button" aria-pressed="false"><i aria-hidden="true"></i><span></span></button>
+
+<main>
+  <section class="summons" id="intro" aria-labelledby="introTitle">
+    <p class="summons-stamp" id="introStamp" aria-hidden="true"></p>
+    <h1 id="introTitle"></h1>
+    <p class="summons-body" id="introBody"></p>
+    <button class="btn" id="openBtn" type="button"></button>
+    <p class="summons-note" id="introNote"></p>
+  </section>
+
+  <nav class="hud" id="hud" aria-label="Lanterns" hidden>
+    <p id="hudText" role="status"></p>
+    <div class="hud-row" id="hudRow"></div>
+  </nav>
+
+  <section class="paper" id="paper" role="dialog" aria-labelledby="paperTitle" tabindex="-1" hidden>
+    <p class="paper-no" id="paperNo"></p>
+    <h2 id="paperTitle"></h2>
+    <p class="paper-body" id="paperBody"></p>
+    <p class="paper-sign" id="paperSign"></p>
+    <span class="guilty" id="paperStamp" aria-hidden="true"></span>
+    <div class="paper-actions" id="paperActions"></div>
+  </section>
+
+  <p class="count" id="count" role="status" hidden></p>
+</main>
+
+<noscript>Please turn on JavaScript to open this surprise.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
